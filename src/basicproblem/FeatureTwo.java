@@ -15,6 +15,8 @@ public class FeatureTwo {
 
         System.out.println("hello this change from remote branch");
 
+
+        System.out.println("hello this is my second change from remote branch");
         System.out.println("Sum of digits: " + sum);
     }
 }
